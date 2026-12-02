@@ -35,25 +35,22 @@ ul { padding-inline-start: 2em; margin-block: 0 16px; }
 li + li { margin-block-start: .25em; }
 sub { font-size: 12px; color: var(--muted); }
 </style></head><body><main class="shell"><nav aria-label="Preview controls"><span>README preview · SVG animation</span><a href="?theme=light">Light</a><a href="?theme=dark">Dark</a><a href="" id="replay">Replay entrance</a></nav><article>
-<a href="https://sanyamjain0315.github.io/sanyamjain0315/windows-xp-profile.html">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/windows7-still.png">
-    <img src="assets/windows7.gif" width="100%" alt="Sanyam Jain’s animated Windows desktop. Click to open the interactive About Me page.">
-  </picture>
-</a>
-<p align="center"><sub>Click the desktop to explore.</sub></p>
+<p align="center">
+  <strong><a href="https://sanyamjain0315.github.io/">Check out my portfolio site ↗</a></strong><br>
+  <sub>Recruiters and AI agents: <a href="https://sanyamjain0315.github.io/recruiter/">Visit my recruiter page ↗</a></sub>
+</p>
 <p><a name="summary"></a></p>
 <h2><img src="assets/heading-summary.svg" width="420" alt="Summary"></h2>
 <a href="https://sanyamjain0315.github.io/sanyamjain0315/summary.html">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/summary-mobile.svg">
-  <img src="assets/summary.svg" alt="I’m Sanyam, an M.S. Computer Science candidate at Boston University. I build event-driven backends and experiment with local AI agents. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions. I believe AI should be open-source, private, and under its users’ control. That keeps me tinkering with local models—and learning something new about backend engineering every day.">
+  <img src="assets/summary.svg" alt="I’m Sanyam, an M.S. Computer Science candidate at Boston University. I build streaming systems, ML backends, and local AI agents that navigate phone menus. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions. I believe AI should be open-source, private, and under its users’ control. That keeps me tinkering with local models—and learning something new about backend engineering every day.">
 </picture>
 </a>
 <p><sub>Click the summary to open its replayable version.</sub></p>
 <details>
 <summary>Read the plain-text summary</summary>
-<p>I’m <strong>Sanyam</strong>, an M.S. Computer Science candidate at <strong>Boston University</strong>. I build event-driven backends and experiment with local AI agents. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions.</p>
+<p>I’m <strong>Sanyam</strong>, an M.S. Computer Science candidate at <strong>Boston University</strong>. I build streaming systems, ML backends, and local AI agents that navigate phone menus. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions.</p>
 <p>I believe AI should be <strong>open-source, private, and under its users’ control</strong>. That keeps me tinkering with local models—and learning something new about backend engineering every day.</p>
 </details>
 <p align="center">
@@ -64,8 +61,8 @@ sub { font-size: 12px; color: var(--muted); }
 <p><a name="showcase-projects"></a></p>
 <h2><img src="assets/heading-showcase.svg" width="440" alt="Showcase projects"></h2>
 <h3><a href="https://github.com/sanyamjain0315/NoDust">NoDust</a></h3>
-<p>A streaming pipeline that turns simulated air-quality sensor events into hourly aggregates and anomaly alerts. Kafka carries the events, Spark processes them, and PostgreSQL stores the results.</p>
-<p><strong>Python · Kafka · Spark · PostgreSQL</strong><br />
+<p>A streaming pipeline that turns simulated construction-site air-quality readings into hourly aggregates and anomaly alerts. Kafka carries the events, PySpark processes them, and PostgreSQL stores the aggregates. The pipeline also supports XGBoost forecasting for pollution spikes.</p>
+<p><strong>Python · Kafka · PySpark · PostgreSQL · XGBoost</strong><br />
 <a href="https://github.com/sanyamjain0315/NoDust/blob/main/material/nodust-architecture.png">Architecture</a> · <a href="https://github.com/sanyamjain0315/NoDust#quick-start">Run it locally</a></p>
 <h3><a href="https://github.com/sanyamjain0315/cuda-wildfirespread-simulation">CUDA wildfire simulation</a></h3>
 <p>Monte Carlo wildfire simulation on the GPU. I wrote the CPU baseline and implemented CUDA dynamic parallelism, then compared the approaches through profiling and benchmarks.</p>
@@ -77,6 +74,13 @@ sub { font-size: 12px; color: var(--muted); }
 <p>A Chrome extension I published to make YouTube use more intentional: daily watch-time tracking and a short pause before continuing.</p>
 <p><strong>JavaScript · Chrome Extensions</strong><br />
 <a href="https://chromewebstore.google.com/detail/yt-gatekeeper/paggklmpeoleddkmffideelfdcgmcbjm">Chrome Web Store</a></p>
+</details>
+<details>
+<summary>More past work: Go streaming and ASL recognition</summary>
+<ul>
+<li><strong>Go stream processing · BU</strong> — Evaluated cache bypassing, asynchronous prefetching, and cross-batch caching across read-heavy and write-heavy workloads.</li>
+<li><strong>Computer vision &amp; ASL · Talks.ai</strong> — Trained continuous American Sign Language recognition models and benchmarked video architectures.</li>
+</ul>
 </details>
 <p><a name="languages"></a></p>
 <h2><img src="assets/heading-languages.svg" width="480" alt="Languages across my GitHub"></h2>
@@ -90,15 +94,12 @@ sub { font-size: 12px; color: var(--muted); }
 <p><a name="skills-and-tools"></a></p>
 <h2><img src="assets/heading-skills.svg" width="460" alt="Skills and tools I use"></h2>
 <p><strong>Backend &amp; data</strong>   Python, Go, SQL, FastAPI, Kafka, Spark, PostgreSQL<br />
-<strong>AI &amp; systems</strong>   PyTorch, computer vision, llama.cpp, RAG, C++, CUDA<br />
+<strong>AI &amp; systems</strong>   PyTorch, computer vision, llama.cpp, Ollama, RAG, C++, CUDA<br />
 <strong>Infrastructure</strong>   Docker, AWS, Google Cloud, GitHub Actions</p>
 <p><a name="ongoing-projects"></a></p>
 <h2><img src="assets/heading-ongoing.svg" width="440" alt="Ongoing projects"></h2>
 <ul>
-<li><strong>BU Spark!</strong> — Applied AI work for a healthcare administration client. The local AI phone-navigation project below is part of this engagement.</li>
-<li><strong>Local AI phone navigation</strong> — Building an agent and a simulator to test when local models dial, wait, or hand off.</li>
-<li><strong>Computer vision &amp; ASL · Talks.ai</strong> — Training continuous sign-language recognition models and benchmarking video architectures. I’m also exploring graph neural networks for sign recognition.</li>
-<li><strong>Go stream processing · BU</strong> — Evaluating cache bypassing, asynchronous prefetching, and cross-batch caching across read-heavy and write-heavy workloads.</li>
+<li><strong>AWHS insurance call navigation agent · BU Spark!</strong> — Building a Python desktop app that uses a local model served with Ollama to navigate insurance helplines, wait on hold, and notify the user when a representative answers. I built a simulator to measure latency and test when the model dials, waits, or hands off.</li>
 </ul>
 <p><a name="planned-projects"></a></p>
 <h2><img src="assets/heading-planned.svg" width="440" alt="Planned projects"></h2>

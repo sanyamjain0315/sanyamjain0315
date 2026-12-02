@@ -40,14 +40,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Other motion and image assets
+## Summary motion
 
 The summary's pre-authored, diffusion-inspired parallel word refinement is an
 original approximation, not copied code or an exact reproduction of Inception's
 live chat. Research of that live site received HTTP 429, so no claim of exact
 visual or behavioral fidelity is made.
-
-`assets/windows7-still.png` is the first composited frame extracted from the
-repository's existing `assets/windows7.gif`. It does not introduce a new image
-source or change the source image's ownership or license. This notice does not
-assert rights to that existing image or grant a new license for it.
