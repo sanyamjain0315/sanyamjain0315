@@ -1,31 +1,20 @@
 # Publish the GitHub profile
 
-The profile uses `README.md`, `assets/`, and `windows-xp-profile.html` in the public
+The profile uses `README.md` and `assets/` in the public
 [`sanyamjain0315/sanyamjain0315`](https://github.com/sanyamjain0315/sanyamjain0315)
-repository. Keep the relative asset paths intact. No changes have been published
-by the local editing tools.
+repository. Keep the relative asset paths intact.
 
-## 1. Enable the clickable desktop
+## 1. Portfolio links and summary replay
 
-The README starts with the supplied `assets/windows7.gif`. Clicking it opens:
+The README links to the [portfolio](https://sanyamjain0315.github.io/) and its
+[recruiter view](https://sanyamjain0315.github.io/recruiter/). Both are hosted
+separately from this profile repository.
 
-<https://sanyamjain0315.github.io/sanyamjain0315/windows-xp-profile.html>
-
-GitHub normally shows an HTML file's **source**, not an interactive website. To
-serve the desktop itself:
-
-1. Publish the HTML and its referenced image assets to `main`.
-2. Open the repository's **Settings → Pages**.
-3. Select **Deploy from a branch**, **main**, and **/ (root)**; save.
-4. Wait for the Pages deployment, then test the URL above.
-
-Pages was disabled when this profile was prepared, so the banner link will not
-work until that one-time setting is enabled. If you use another host, replace
-the first link in `README.md`. The local desktop can be opened directly from
-`windows-xp-profile.html` without Pages.
-
-The GIF is unchanged. Readers who prefer reduced motion receive
-`assets/windows7-still.png`, its first frame, through a `<picture>` source.
+This repository's GitHub Pages site serves the interactive
+[summary replay](https://sanyamjain0315.github.io/sanyamjain0315/summary.html).
+To configure it, open **Settings → Pages** and select **Deploy from a branch**,
+**main**, and **/ (root)**. The README itself and its SVG images do not
+require Pages.
 
 ## 2. Language percentages — no external service required
 
@@ -87,19 +76,19 @@ There is no browser-side API call or visitor tracking. These are snapshots, not
 real-time stats; README images may additionally be cached by GitHub. Automatic
 refresh updates the **GitHub README**. Commits made with `GITHUB_TOKEN` do not
 trigger branch-based Pages builds, so a Pages-hosted copy of `preview.html` can
-retain older stats until the next Pages deployment; the desktop banner link is
-unaffected.
+retain older stats until the next Pages deployment.
 
 ## 3. Headings and diffusion-inspired summary
 
 The section headings adapt the clip reveal and color shimmer patterns from
 [WaterTian's SVG motion cookbook](https://github.com/WaterTian/svg-motion-cookbook).
-Their text stays stationary while an underline reveals and shimmers once. All
+Their text stays stationary while an underline reveals and shimmers once. Heading
 motion ends within 2.8 seconds. Attribution and the upstream MIT license are in
 `THIRD_PARTY_NOTICES.md`.
 
 The summary resolves words in parallel from faint, blurred text and a brief
-scrambled overlay, rather than typing left to right. It is an SVG approximation
+scrambled overlay, rather than typing left to right. It settles after four seconds.
+It is an SVG approximation
 inspired by diffusion text generation, **not Inception's actual chat renderer**.
 The live chat could not be inspected because it returned a security checkpoint.
 GitHub README content cannot run that site's JavaScript or embed its chat UI.
@@ -121,24 +110,22 @@ using the same script. Replay respects reduced motion and leaves the summary
 static when that preference is enabled. With JavaScript disabled, reloading the
 replay page is the fallback.
 
-To edit the summary or heading labels, update `tools/build_profile_motion.py`,
-then run:
+To edit the summary or heading labels, update `tools/build_profile_motion.py`.
+If the summary changes, also update its alt text and plain-text copy in
+`README.md` and its plain-text copy in `summary.html`. Then run:
 
 ```sh
 python3 tools/build_profile_motion.py
 python3 tools/build_profile_motion.py --check
 ```
 
-The supplied desktop GIF is independent of these effects; regenerate it
-separately if you change the HTML and want the recording to match.
-
 ## 4. Content and preview
 
-The README order is banner, summary, showcase projects, language percentages,
-skills/tools, ongoing projects, planned projects, and personal interests.
-NoDust and the CUDA project are the primary showcase. YT Gatekeeper is retained
-in an expandable entry. BU Spark! and the phone agent are described separately
-without presenting them as unrelated engagements; the Go research is retained.
+The README order is portfolio links, summary, showcase projects, language
+percentages, skills/tools, ongoing projects, planned projects, and personal
+interests. NoDust and the CUDA project are the primary showcase. YT Gatekeeper,
+Go stream processing, and Talks.ai appear in expandable entries. The BU Spark!
+insurance call agent is listed under ongoing projects.
 
 No planned-project details were supplied, so that section says none are listed
 rather than inventing commitments. Replace that line with your confirmed plans.
@@ -152,10 +139,8 @@ article from `README.md`:
 uv run --no-cache tools/build_profile_preview.py
 ```
 
-Open `preview.html` locally to inspect the profile, and open
-`windows-xp-profile.html` for the desktop. The banner link in the preview still
-points to the public Pages URL and requires the setup above. Check the README
-on GitHub after publication, including the mobile and reduced-motion versions.
+Open `preview.html` locally to inspect the profile. Check the README on GitHub
+after publication, including the mobile and reduced-motion versions.
 
 The previous painting assets remain in the repository, unchanged. The README
 no longer displays that painting as its banner, so the old top-of-page artwork

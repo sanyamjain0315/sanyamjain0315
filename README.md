@@ -1,11 +1,7 @@
-<a href="https://sanyamjain0315.github.io/sanyamjain0315/windows-xp-profile.html">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/windows7-still.png">
-    <img src="assets/windows7.gif" width="100%" alt="Sanyam Jain’s animated Windows desktop. Click to open the interactive About Me page.">
-  </picture>
-</a>
-
-<p align="center"><sub>Click the desktop to explore.</sub></p>
+<p align="center">
+  <strong><a href="https://sanyamjain0315.github.io/">Check out my portfolio site ↗</a></strong><br>
+  <sub>Recruiters and AI agents: <a href="https://sanyamjain0315.github.io/recruiter/">Visit my recruiter page ↗</a></sub>
+</p>
 
 <a name="summary"></a>
 
@@ -14,7 +10,7 @@
 <a href="https://sanyamjain0315.github.io/sanyamjain0315/summary.html">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/summary-mobile.svg">
-  <img src="assets/summary.svg" alt="I’m Sanyam, an M.S. Computer Science candidate at Boston University. I build event-driven backends and experiment with local AI agents. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions. I believe AI should be open-source, private, and under its users’ control. That keeps me tinkering with local models—and learning something new about backend engineering every day.">
+  <img src="assets/summary.svg" alt="I’m Sanyam, an M.S. Computer Science candidate at Boston University. I build streaming systems, ML backends, and local AI agents that navigate phone menus. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions. I believe AI should be open-source, private, and under its users’ control. That keeps me tinkering with local models—and learning something new about backend engineering every day.">
 </picture>
 </a>
 
@@ -23,7 +19,7 @@
 <details>
 <summary>Read the plain-text summary</summary>
 
-I’m **Sanyam**, an M.S. Computer Science candidate at **Boston University**. I build event-driven backends and experiment with local AI agents. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions.
+I’m **Sanyam**, an M.S. Computer Science candidate at **Boston University**. I build streaming systems, ML backends, and local AI agents that navigate phone menus. I’m happiest working out how a system behaves as events arrive, queues fill, and models make decisions.
 
 I believe AI should be **open-source, private, and under its users’ control**. That keeps me tinkering with local models—and learning something new about backend engineering every day.
 
@@ -41,9 +37,9 @@ I believe AI should be **open-source, private, and under its users’ control**.
 
 ### [NoDust](https://github.com/sanyamjain0315/NoDust)
 
-A streaming pipeline that turns simulated air-quality sensor events into hourly aggregates and anomaly alerts. Kafka carries the events, Spark processes them, and PostgreSQL stores the results.
+A streaming pipeline that turns simulated construction-site air-quality readings into hourly aggregates and anomaly alerts. Kafka carries the events, PySpark processes them, and PostgreSQL stores the aggregates. The pipeline also supports XGBoost forecasting for pollution spikes.
 
-**Python · Kafka · Spark · PostgreSQL**  
+**Python · Kafka · PySpark · PostgreSQL · XGBoost**\
 [Architecture](https://github.com/sanyamjain0315/NoDust/blob/main/material/nodust-architecture.png) · [Run it locally](https://github.com/sanyamjain0315/NoDust#quick-start)
 
 ### [CUDA wildfire simulation](https://github.com/sanyamjain0315/cuda-wildfirespread-simulation)
@@ -65,6 +61,14 @@ A Chrome extension I published to make YouTube use more intentional: daily watch
 
 </details>
 
+<details>
+<summary>More past work: Go streaming and ASL recognition</summary>
+
+- **Go stream processing · BU** — Evaluated cache bypassing, asynchronous prefetching, and cross-batch caching across read-heavy and write-heavy workloads.
+- **Computer vision &amp; ASL · Talks.ai** — Trained continuous American Sign Language recognition models and benchmarked video architectures.
+
+</details>
+
 <a name="languages"></a>
 
 ## <img src="assets/heading-languages.svg" width="480" alt="Languages across my GitHub">
@@ -83,17 +87,14 @@ A Chrome extension I published to make YouTube use more intentional: daily watch
 ## <img src="assets/heading-skills.svg" width="460" alt="Skills and tools I use">
 
 **Backend &amp; data** &nbsp; Python, Go, SQL, FastAPI, Kafka, Spark, PostgreSQL  
-**AI &amp; systems** &nbsp; PyTorch, computer vision, llama.cpp, RAG, C++, CUDA  
+**AI &amp; systems** &nbsp; PyTorch, computer vision, llama.cpp, Ollama, RAG, C++, CUDA\
 **Infrastructure** &nbsp; Docker, AWS, Google Cloud, GitHub Actions
 
 <a name="ongoing-projects"></a>
 
 ## <img src="assets/heading-ongoing.svg" width="440" alt="Ongoing projects">
 
-- **BU Spark!** — Applied AI work for a healthcare administration client. The local AI phone-navigation project below is part of this engagement.
-- **Local AI phone navigation** — Building an agent and a simulator to test when local models dial, wait, or hand off.
-- **Computer vision &amp; ASL · Talks.ai** — Training continuous sign-language recognition models and benchmarking video architectures. I’m also exploring graph neural networks for sign recognition.
-- **Go stream processing · BU** — Evaluating cache bypassing, asynchronous prefetching, and cross-batch caching across read-heavy and write-heavy workloads.
+- **AWHS insurance call navigation agent · BU Spark!** — Building a Python desktop app that uses a local model served with Ollama to navigate insurance helplines, wait on hold, and notify the user when a representative answers. I built a simulator to measure latency and test when the model dials, waits, or hands off.
 
 <a name="planned-projects"></a>
 
