@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "username": "sanyamjain0315",
-  "retrieved_at_utc": "2026-11-30T19:10:05Z",
-  "repository_count": 20,
+  "retrieved_at_utc": "2026-12-15T01:38:35Z",
+  "repository_count": 21,
   "fork_count": 4,
-  "repositories_with_language_data": 18,
+  "repositories_with_language_data": 19,
   "scope": {
     "visibility": "public",
     "ownership": "owned by sanyamjain0315 (not organization or contributed repositories)",
@@ -20,64 +20,64 @@
     "repository_details_published": false,
     "coverage": "Public owned repositories"
   },
-  "total_bytes": 938468,
+  "total_bytes": 973272,
   "language_count": 14,
   "percentage_rounding": "Largest remainder, 0.01 percentage points; nonempty totals sum to 100.00%.",
   "languages": [
     {
       "name": "Python",
-      "bytes": 335102,
-      "percentage": 35.71
+      "bytes": 332057,
+      "percentage": 34.12
     },
     {
       "name": "Cuda",
       "bytes": 244340,
-      "percentage": 26.04
+      "percentage": 25.11
     },
     {
       "name": "Java",
       "bytes": 164004,
-      "percentage": 17.48
+      "percentage": 16.85
     },
     {
       "name": "C",
       "bytes": 101823,
-      "percentage": 10.85
+      "percentage": 10.46
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 47494,
+      "percentage": 4.88
     },
     {
       "name": "TypeScript",
       "bytes": 41300,
-      "percentage": 4.4
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 23651,
-      "percentage": 2.52
+      "percentage": 4.24
     },
     {
       "name": "CSS",
-      "bytes": 10895,
-      "percentage": 1.16
+      "bytes": 24901,
+      "percentage": 2.56
     },
     {
       "name": "C++",
       "bytes": 9175,
-      "percentage": 0.98
+      "percentage": 0.94
     },
     {
       "name": "Mermaid",
       "bytes": 2648,
-      "percentage": 0.28
+      "percentage": 0.27
     },
     {
       "name": "PLpgSQL",
       "bytes": 2368,
-      "percentage": 0.25
+      "percentage": 0.24
     },
     {
       "name": "Makefile",
       "bytes": 1594,
-      "percentage": 0.17
+      "percentage": 0.16
     },
     {
       "name": "Shell",
@@ -92,7 +92,7 @@
     {
       "name": "Procfile",
       "bytes": 41,
-      "percentage": 0.0
+      "percentage": 0.01
     }
   ]
 }
